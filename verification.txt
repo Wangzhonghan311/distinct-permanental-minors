@@ -1,0 +1,12 @@
+m= 2 pairs= 6 matrix-copy-pair cases= 192
+neither 2 Pr[collision], E[r^2], Pr[diff=0]: 1/2 1/4 1/2
+same column 2 Pr[collision], E[r^2], Pr[diff=0]: 1/2 1/4 1/2
+same row 2 Pr[collision], E[r^2], Pr[diff=0]: 1/2 1/4 1/2
+m= 3 pairs= 36 matrix-copy-pair cases= 73728
+neither 18 Pr[collision], E[r^2], Pr[diff=0]: 33/64 11/32 19/32
+same column 9 Pr[collision], E[r^2], Pr[diff=0]: 19/32 53/128 19/32
+same row 9 Pr[collision], E[r^2], Pr[diff=0]: 19/32 53/128 19/32
+rejected shared entry : exclusive block
+rejected reuse copy : joint support
+rejected sum : multilinearity
+PASS (finite checks of the reduction only, HKS is an external theorem)
